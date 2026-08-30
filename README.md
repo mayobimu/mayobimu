@@ -14,3 +14,21 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# mayobimu
+
+Webエンジニアとして、Ruby on Railsを中心にWebサービスの開発・運用に携わっています。
+
+バックエンドを中心に、フロントエンドやインフラの保守・運用も経験してきました。
+
+## Tech
+
+- Ruby / Ruby on Rails
+- JavaScript
+- SQL / MySQL
+- Docker
+- Git
+
+## Links
+
+- [Qiita](https://qiita.com/mayobimu)
+- [Zenn](https://zenn.dev/mayobimu)
