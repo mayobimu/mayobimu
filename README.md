@@ -32,3 +32,4 @@ Webエンジニアとして、Ruby on Railsを中心にWebサービスの開発�
 
 - [Qiita](https://qiita.com/mayobimu)
 - [Zenn](https://zenn.dev/mayobimu)
+- [ X ](https://x.com/myobimu)
